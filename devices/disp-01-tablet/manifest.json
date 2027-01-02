@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "device_id": "disp-01-tablet",
+  "profile": "tablet_11",
+  "display_type": "tablet",
+  "orientation": "portrait",
+  "resolution": {
+    "width": 800,
+    "height": 1280,
+    "aspect_ratio": "10:16",
+    "ppi": 207
+  },
+  "theme": "tablet",
+  "default_theme": "dark",
+  "theme_switch": "manual",
+  "color_mode": "rgb",
+  "clock_mode": "live_js",
+  "interactive": true,
+  "supports_live_js": true,
+  "supports_night_mode": true,
+  "enabled": true,
+  "mock": false,
+  "generated_at": "2. 1. 2027 13:02",
+  "generated_at_local": "2. 1. 2027 13:02",
+  "generated_time_short": "13:02",
+  "daily_build_number": 11,
+  "build_id": "20270102-1302-r11-2b727b66",
+  "build_ts": 1798891348,
+  "app_version": "2.33",
+  "code_commit_sha": "e21c618",
+  "code_commit_at_local": "2. 1. 2027 11:30",
+  "code_commit_short": "2. 1. 11:30",
+  "keep_awake_default": "always",
+  "playlist": {
+    "mode": "single",
+    "rotate_interval_min": 5,
+    "rotate_interval_sec": 300,
+    "rotate_interval_options_min": [
+      1,
+      5,
+      15,
+      30
+    ],
+    "pages": [
+      {
+        "id": "tablet_p1",
+        "title": "1. obrazovka"
+      },
+      {
+        "id": "tablet_p2",
+        "title": "2. obrazovka"
+      },
+      {
+        "id": "tablet_p3",
+        "title": "3. obrazovka"
+      }
+    ],
+    "schedule": [],
+    "alert_override": {
+      "enabled": true,
+      "page": "tablet_p3"
+    }
+  },
+  "partial_clock": null,
+  "local_overlay_bbox": null,
+  "hardware_controls": null,
+  "live_widgets": {
+    "pid_trains": {
+      "enabled": true,
+      "refresh_interval_sec": 60,
+      "from_station": "Zbuzany",
+      "to_station": "Praha-Smíchov"
+    }
+  },
+  "weather_locations": {
+    "rotate_enabled": true,
+    "rotate_interval_sec": 10,
+    "rotate_interval_options_sec": [
+      5,
+      10,
+      30,
+      60,
+      180,
+      300
+    ],
+    "bg_transparency_pct": 40,
+    "locations": [
+      {
+        "id": "zbuzany",
+        "name": "Zbuzany"
+      },
+      {
+        "id": "trutnov",
+        "name": "Trutnov"
+      },
+      {
+        "id": "tauplitz",
+        "name": "Tauplitz (Rakousko)"
+      },
+      {
+        "id": "scauri",
+        "name": "Scauri (Itálie)"
+      },
+      {
+        "id": "xylokastro",
+        "name": "Xylokastro (Řecko)"
+      }
+    ],
+    "active_locations": [
+      "zbuzany",
+      "trutnov",
+      "tauplitz",
+      "xylokastro"
+    ]
+  },
+  "meteo_radar_views": {
+    "views": [
+      {
+        "id": "cz",
+        "label": "Celá ČR"
+      },
+      {
+        "id": "local",
+        "label": "Zbuzany 30 km"
+      }
+    ],
+    "active_views": [
+      "cz",
+      "local"
+    ],
+    "rotate_interval_sec": 15,
+    "rotate_interval_options_sec": [
+      5,
+      10,
+      15,
+      30,
+      60
+    ],
+    "local_radius_km": 30,
+    "animation_frames": 6,
+    "animation_step_min": 10,
+    "animation_frame_ms": 700,
+    "animation_hold_latest_ms": 1500,
+    "live_enabled": true,
+    "live_window": "06:00-24:00",
+    "live_refresh_interval_sec": 600
+  },
+  "background": {
+    "enabled": true,
+    "mode": "monthly",
+    "current_month": 1,
+    "current_month_label": "Leden",
+    "monthly_configured_count": 12,
+    "fit": "cover",
+    "transparency_pct": 20,
+    "target_resolutions": {
+      "portrait": "800x1280",
+      "landscape": "1280x800"
+    }
+  },
+  "ai_summary_sections": {
+    "sections": [
+      {
+        "id": "family",
+        "label": "Rodinné"
+      },
+      {
+        "id": "pavel",
+        "label": "Pro Pavla"
+      },
+      {
+        "id": "martinka",
+        "label": "Pro Martinku"
+      }
+    ],
+    "active_sections": [
+      "family",
+      "pavel",
+      "martinka"
+    ]
+  }
+}
